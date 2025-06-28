@@ -1,28 +1,78 @@
-# Tutorial
+<img src="./assets/images/dbest-logo2.png" alt="Logo do DBest" width="256">
 
-- [Video](https://drive.google.com/file/d/1rVHPREA01zJECbvvQw993akv84rbHDD-/view?usp=sharing)
+# Database Engine for Seamless Transformations (DBest)
 
-## Table of Contents
+**DBest** is an interactive database engine designed for creating, visualizing, and executing query plans. This engine enables users to design query execution plans through an intuitive drag-and-drop interface, making it easier to understand query execution, optimize performance, and integrate diverse data sources. DBest is ideal for teaching, data integration, and enhancing query efficiency.
 
-1. [Data Sources](01%20-%20data-sources)
-    - [Tutorial data](01a%20-%20tutorial-data)
-2. [Operators](02%20-%20operators)
-3. [Creating a query tree](03%20-%20creating-query-tree)
-4. [Using basic operators](04%20-%20using-basic-operators)
-5. [Running queries](05%20-%20running-queries)
-6. [Other query options](06%20-%20other-query-options)
-7. [Working with CSV](07%20-%20working-with-CSV)
-8. [Working with temporary tables](08%20-%20working-with-temp-tables)
-9. [Understanding schemas](09%20-%20understanding-schemas)
-10. [Understanding indexes](10%20-%20understanding-indexes)
-11. [Creating indexes](11%20-%20creating-indexes)
-12. [Equi-joins and non-equi-joins](12%20-%20equi-joins)
-13. [Join types](13%20-%20join-types)
-14. [Join algorithms](14%20-%20join-algorithms)
-15. [Using boolean expressions](15%20-%20using-boolean-expressions)
-16. [Comparing query costs](16%20-%20comparing-query-costs)
-17. [Optimizarion techniques](17%20-%20optimization-techniques)
-18. [Query Examples](18%20-%20examples)
+
+Key features of the DBest engine include:  
+- **Creating Query Plans**: Build complex query execution plans using a drag-and-drop interface.  
+- **Visualizing Execution Trees**: Gain clear insights into query structures and operator relationships.  
+- **Optimizing Performance**: Improve query efficiency by adjusting execution paths.  
+- **Teaching Database Concepts**: Provide students with practical tools to learn query optimization and database internals.  
+- **Integrating Data Sources**: Seamlessly combine data from heterogeneous data sources
+  
+<br>
+
+---
+
+<br>
+
+## DBest as a Query Execution Tool
+
+It is important to note that **DBest is not a query optimizer**. While traditional database management systems (DBMS) often include sophisticated query optimization techniques that automatically transform SQL queries into efficient execution plans, DBest operates differently. DBest's primary function is to **execute predefined query plans** that have been manually created by the user.
+
+
+In DBest:
+
+- **User-Defined Query Plans**: Users manually create query plans by selecting operators and arranging them into an execution tree. The query plan is explicitly designed by the user, specifying exactly how the query should be executed.
+  
+- **No Automatic Query Optimization**: DBest does not automatically optimize query plans. Unlike a DBMS, which analyzes queries to find the most efficient execution path, DBest assumes that the user has designed the query plan based on their specific needs and understanding of the data. 
+
+- **Execution of Query Plans**: DBest's role is to **execute the provided query plan** exactly as it is defined. This includes reading the input data, applying the selected operators, and producing a result set based on the sequence of operations specified by the user.
+
+While DBest does not optimize queries, it provides **query cost indicators** to help users analyze the performance of their query execution:
+
+<!-- - **Execution Time**: DBest tracks the time it takes to execute each operator and the overall query plan. -->
+- **Memory Usage**: DBest provides information on memory usage during query execution, helping users identify areas where memory may become a bottleneck.
+- **Operator Costs**: Each operator in the query plan has an associated cost, and DBest can collect and report on the cost of executing individual operators, allowing users to identify expensive operations and adjust their query plans accordingly.
+
+These indicators help users understand the efficiency of their query plans, enabling them to make informed decisions about how to optimize their plans manually if needed.
+
+<br>
+
+---
+
+<br>
+
+
+## Getting Started
+
+To get started with DBest, follow these steps:
+
+1. **Install DBest:**  
+   Download the DBest JAR [file](DBest.jar) and run it to launch the tool. Make sure you have Java 17 installed, as it is required to execute the application.
+
+2. **Read the [Tutorial](tutorial/README.md):**  
+   Explore the tutorial for a comprehensive, step-by-step guide to using DBest. Learn how to create indexes, build query trees, and run queries effectively.
+
+3. **Access Sample Data:**  
+   Practice using the tool with sample data provided in the tutorial. You can download the dataset [here](tutorial/01a%20-%20tutorial-data.md).
+
+<br>
+
+---
+
+<br>
+
+## About DBest
+
+DBest began as a project under the guidance of **Professor Sergio Mergen**, initially designed to teach database internals. Over time, it evolved to cover additional topics, including relational algebra, broadening its educational scope. Today, DBest also serves as a practical tool for seamlessly integrating data sources.
+
+Special acknowledgment goes to **Rhuan Moreira Maciel** and **Luiz Henrique Broch Lago**, whose early contributions were important in the development and growth of the tool.
+
+
+
 
 
 
