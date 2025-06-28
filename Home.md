@@ -45,26 +45,6 @@ These indicators help users understand the efficiency of their query plans, enab
 
 <br>
 
-
-## Getting Started
-
-To get started with DBest, follow these steps:
-
-1. **Install DBest:**  
-   Download the DBest JAR [file](DBest.jar) and run it to launch the tool. Make sure you have Java 17 installed, as it is required to execute the application.
-
-2. **Read the [Tutorial](tutorial/README.md):**  
-   Explore the tutorial for a comprehensive, step-by-step guide to using DBest. Learn how to create indexes, build query trees, and run queries effectively.
-
-3. **Access Sample Data:**  
-   Practice using the tool with sample data provided in the tutorial. You can download the dataset [here](tutorial/01a%20-%20tutorial-data.md).
-
-<br>
-
----
-
-<br>
-
 ## About DBest
 
 DBest began as a project under the guidance of **Professor Sergio Mergen**, initially designed to teach database internals. Over time, it evolved to cover additional topics, including relational algebra, broadening its educational scope. Today, DBest also serves as a practical tool for seamlessly integrating data sources.
