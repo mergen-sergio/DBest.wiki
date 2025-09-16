@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./09 - understanding-schemas.md">Previous</a>
+    <a href="./09 - understanding-schemas">Previous</a>
 </div>
 <div align="right">
-  <a href="./11 - creating-indexes.md">Next</a>
+  <a href="./11 - creating-indexes">Next</a>
 </div>
 
 # DBest Indexing Strategy
@@ -60,8 +60,8 @@ Non-clustered indexes, or **secondary indexes**, are built on columns other than
 <br>
 
 <div align="left">
-    <a href="./09 - understanding-schemas.md">Previous</a>
+    <a href="./09 - understanding-schemas">Previous</a>
 </div>
 <div align="right">
-  <a href="./11 - creating-indexes.md">Next</a>
+  <a href="./11 - creating-indexes">Next</a>
 </div>
