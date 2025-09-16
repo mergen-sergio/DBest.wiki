@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./10 - understanding-indexes.md">Previous</a>
+    <a href="./10 - understanding-indexes">Previous</a>
 </div>
 <div align="right">
-  <a href="./12 - equi-joins.md">Next</a>
+  <a href="./12 - equi-joins">Next</a>
 </div>
 
 # Creating and Using an Index
@@ -122,8 +122,8 @@ Indexes designed to store all columns needed for a query within the key/value pa
 <br>
 
 <div align="left">
-    <a href="./10 - understanding-indexes.md">Previous</a>
+    <a href="./10 - understanding-indexes">Previous</a>
 </div>
 <div align="right">
-  <a href="./12 - equi-joins.md">Next</a>
+  <a href="./12 - equi-joins">Next</a>
 </div>
