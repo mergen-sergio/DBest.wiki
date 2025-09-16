@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./15 - using-boolean-expressions.md">Previous</a>
+    <a href="./15 - using-boolean-expressions">Previous</a>
 </div>
 <div align="right">
-  <a href="./17 - optimization-techniques.md">Next</a>
+  <a href="./17 - optimization-techniques">Next</a>
 </div>
 
 # Query Plan Comparison and Efficiency
@@ -90,9 +90,9 @@ Query plan comparisons provide valuable insights:
 By advancing records incrementally, you can evaluate the effort required to fetch the next tuple and uncover optimization opportunities for improved query execution.
 
 <div align="left">
-    <a href="./15 - using-boolean-expressions.md">Previous</a>
+    <a href="./15 - using-boolean-expressions">Previous</a>
 </div>
 <div align="right">
-  <a href="./17 - optimization-techniques.md">Next</a>
+  <a href="./17 - optimization-techniques">Next</a>
 </div>
 
