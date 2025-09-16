@@ -14,7 +14,7 @@ The SQL files published in the repository were converted into DBest-indexed `.da
 
 ## Downloading the files
 
-The .dat files can be found [here](https://github.com/mergen-sergio/DBest/tree/main/tutorial/assets/data). Unzip the files before loading them into the tool. 
+The .dat files can be found [here](https://github.com/mergen-sergio/DBest/tree/main/assets/data). Unzip the files before loading them into the tool. 
 
 
 
