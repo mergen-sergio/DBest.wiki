@@ -2,7 +2,7 @@
     <a href="../README.md">Previous</a>
 </div>
 <div align="right">
-  <a href="./01a - tutorial-data.md">Next</a>
+  <a href="./01a - tutorial-data">Next</a>
 </div>
 
 ## Data Sources
@@ -37,5 +37,5 @@ This indexing structure enables:
     <a href="../README.md">Previous</a>
 </div>
 <div align="right">
-  <a href="./01a - tutorial-data.md">Next</a>
+  <a href="./01a - tutorial-data">Next</a>
 </div>
