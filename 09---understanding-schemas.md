@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./08 - working-with-temp-tables.md">Previous</a>
+    <a href="./08 - working-with-temp-tables">Previous</a>
 </div>
 <div align="right">
-  <a href="./10 - understanding-indexes.md">Next</a>
+  <a href="./10 - understanding-indexes">Next</a>
 </div>
 
 ## Operator Schemas in DBest
@@ -66,8 +66,8 @@ Proper naming ensures clarity and prevents conflicts in complex query plans. Thi
 <br>
 
 <div align="left">
-    <a href="./08 - working-with-temp-tables.md">Previous</a>
+    <a href="./08 - working-with-temp-tables">Previous</a>
 </div>
 <div align="right">
-  <a href="./10 - understanding-indexes.md">Next</a>
+  <a href="./10 - understanding-indexes">Next</a>
 </div>
