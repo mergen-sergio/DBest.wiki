@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./11 - creating-indexes.md">Previous</a>
+    <a href="./11 - creating-indexes">Previous</a>
 </div>
 <div align="right">
-  <a href="./13 - join-types.md">Next</a>
+  <a href="./13 - join-types">Next</a>
 </div>
 
 # Joins in Relational Table Queries
@@ -51,9 +51,9 @@ Referenced columns are accessible only when the filter operator is connected to 
 <br>
 
 <div align="left">
-    <a href="./11 - creating-indexes.md">Previous</a>
+    <a href="./11 - creating-indexes">Previous</a>
 </div>
 <div align="right">
-  <a href="./13 - join-types.md">Next</a>
+  <a href="./13 - join-types">Next</a>
 </div>
 
