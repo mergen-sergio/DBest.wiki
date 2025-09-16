@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./02 - operators.md">Previous</a>
+    <a href="./02 - operators">Previous</a>
 </div>
 <div align="right">
-  <a href="./04 - using-basic-operators.md">Next</a>
+  <a href="./04 - using-basic-operators">Next</a>
 </div>
 
 # Creating a Query Tree in DBest
@@ -53,9 +53,9 @@ The required properties vary depending on the operator type. Examples include:
 <br>
 
 <div align="left">
-    <a href="./02 - operators.md">Previous</a>
+    <a href="./02 - operators">Previous</a>
 </div>
 <div align="right">
-  <a href="./04 - using-basic-operators.md">Next</a>
+  <a href="./04 - using-basic-operators">Next</a>
 </div>
 
