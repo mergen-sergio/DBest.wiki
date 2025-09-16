@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./06 - other-query-options.md">Previous</a>
+    <a href="./06 - other-query-options">Previous</a>
 </div>
 <div align="right">
-  <a href="./08 - working-with-temp-tables.md">Next</a>
+  <a href="./08 - working-with-temp-tables">Next</a>
 </div>
 
 # Working with CSV Files in DBest
@@ -44,8 +44,8 @@ Both methods allow you to navigate through the records efficiently.
 <br>
 
 <div align="left">
-    <a href="./06 - other-query-options.md">Previous</a>
+    <a href="./06 - other-query-options">Previous</a>
 </div>
 <div align="right">
-  <a href="./08 - working-with-temp-tables.md">Next</a>
+  <a href="./08 - working-with-temp-tables">Next</a>
 </div>
