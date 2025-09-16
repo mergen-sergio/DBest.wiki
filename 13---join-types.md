@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./12 - equi-joins.md">Previous</a>
+    <a href="./12 - equi-joins">Previous</a>
 </div>
 <div align="right">
-  <a href="./14 - join-algorithms.md">Next</a>
+  <a href="./14 - join-algorithms">Next</a>
 </div>
 
 # Join Types
@@ -73,8 +73,8 @@ The example below shows the **Nested Loop Anti Join** between `movie` and `movie
 <br>
 
 <div align="left">
-    <a href="./12 - equi-joins.md">Previous</a>
+    <a href="./12 - equi-joins">Previous</a>
 </div>
 <div align="right">
-  <a href="./14 - join-algorithms.md">Next</a>
+  <a href="./14 - join-algorithms">Next</a>
 </div>
