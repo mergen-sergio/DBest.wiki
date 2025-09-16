@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./01a - tutorial-data.md">Previous</a>
+    <a href="./01a - tutorial-data">Previous</a>
 </div>
 <div align="right">
-  <a href="./03 - creating-query-tree.md">Next</a>
+  <a href="./03 - creating-query-tree">Next</a>
 </div>
 
 
@@ -225,8 +225,8 @@ In DBest, you can build query execution plans by using a variety of operators. T
 <br><br>
  
 <div align="left">
-    <a href="./01a - tutorial-data.md">Previous</a>
+    <a href="./01a - tutorial-data">Previous</a>
 </div>
 <div align="right">
-  <a href="./03 - creating-query-tree.md">Next</a>
+  <a href="./03 - creating-query-tree">Next</a>
 </div>
