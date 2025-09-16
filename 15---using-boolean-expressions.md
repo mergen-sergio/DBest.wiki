@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./14 - join-algorithms.md">Previous</a>
+    <a href="./14 - join-algorithms">Previous</a>
 </div>
 <div align="right">
-  <a href="./16 - comparing-query-costs.md">Next</a>
+  <a href="./16 - comparing-query-costs">Next</a>
 </div>
 
 
@@ -107,10 +107,10 @@ This approach showcases the flexibility of boolean operators in constructing com
 <br>
 
 <div align="left">
-    <a href="./14 - join-algorithms.md">Previous</a>
+    <a href="./14 - join-algorithms">Previous</a>
 </div>
 <div align="right">
-  <a href="./16 - comparing-query-costs.md">Next</a>
+  <a href="./16 - comparing-query-costs">Next</a>
 </div>
 
 
