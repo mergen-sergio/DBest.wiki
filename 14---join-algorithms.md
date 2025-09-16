@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./13 - join-types.md">Previous</a>
+    <a href="./13 - join-types">Previous</a>
 </div>
 <div align="right">
-  <a href="./15 - using-boolean-expressions.md">Next</a>
+  <a href="./15 - using-boolean-expressions">Next</a>
 </div>
 
 # Join Algorithms 
@@ -82,8 +82,8 @@ By understanding the nuances of these join algorithms, their optimal scenarios, 
 <br>
 
 <div align="left">
-    <a href="./13 - join-types.md">Previous</a>
+    <a href="./13 - join-types">Previous</a>
 </div>
 <div align="right">
-  <a href="./15 - using-boolean-expressions.md">Next</a>
+  <a href="./15 - using-boolean-expressions">Next</a>
 </div>
