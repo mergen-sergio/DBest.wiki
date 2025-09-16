@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./16 - comparing-query-costs.md">Previous</a>
+    <a href="./16 - comparing-query-costs">Previous</a>
 </div>
 <div align="right">
-  <a href="./18 - examples.md">Next</a>
+  <a href="./18 - examples">Next</a>
 </div>
 
 # 17 - Optimization Techniques
@@ -305,9 +305,9 @@ While this is a **valid optimization strategy**, many other alternatives exist, 
 
 
 <div align="left">
-    <a href="./16 - comparing-query-costs.md">Previous</a>
+    <a href="./16 - comparing-query-costs">Previous</a>
 </div>
 <div align="right">
-  <a href="./18 - examples.md">Next</a>
+  <a href="./18 - examples">Next</a>
 </div>
 
