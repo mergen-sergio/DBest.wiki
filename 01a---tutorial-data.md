@@ -1,8 +1,8 @@
 <div align="left">
-    <a href="./01 - data-sources.md">Previous</a>
+    <a href="./01 - data-sources">Previous</a>
 </div>
 <div align="right">
-  <a href="./02 - operators.md">Next</a>
+  <a href="./02 - operators">Next</a>
 </div>
 
 # Tutorial Data
@@ -101,10 +101,10 @@ DBest utilizes these indexes to facilitate efficient data access. For additional
 <br>
 
 <div align="left">
-    <a href="./01 - data-sources.md">Previous</a>
+    <a href="./01 - data-sources">Previous</a>
 </div>
 <div align="right">
-  <a href="./02 - operators.md">Next</a>
+  <a href="./02 - operators">Next</a>
 </div>
 
 
